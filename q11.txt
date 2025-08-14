@@ -1,0 +1,4 @@
+What is a language in computers?
+  
+  It is a machine code language and formal system of communciation used to give instruction, represent data,
+   and ineract.

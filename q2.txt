@@ -1,0 +1,4 @@
+Variable:
+          A Variable is used to store the data 
+
+    EX:=My_name= "sai krishna"
